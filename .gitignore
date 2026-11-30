@@ -1,0 +1,44 @@
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 编辑器 / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- 依赖 ----
+node_modules/
+.pnp
+.pnp.js
+vendor/
+venv/
+.venv/
+__pycache__/
+
+# ---- 构建产物 ----
+dist/
+build/
+out/
+*.pyc
+*.pyo
+
+# ---- 日志与临时文件 ----
+*.log
+npm-debug.log*
+yarn-error.log*
+*.tmp
+.cache/
+
+# ---- 环境变量与密钥 ----
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ---- WorkBuddy 本地数据 ----
+.workbuddy/
